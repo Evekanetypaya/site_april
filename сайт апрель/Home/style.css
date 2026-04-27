@@ -1,0 +1,420 @@
+@charset "UTF-8";
+@import url("https://fonts.googleapis.com/css2?family=Staatliches&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Jaro:opsz@6..72&family=Staatliches&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+header {
+  width: 99vw;
+  height: 39vh;
+}
+header nav {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  gap: 19vw;
+}
+header .head_glavtext {
+  display: flex;
+  justify-content: center;
+}
+header .head_glavtext .text_head {
+  font-size: 15rem;
+  font-weight: 200;
+  font-family: "Jaro", sans-serif;
+  color: black;
+  text-decoration: none;
+}
+header .head_maintext {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: baseline;
+  width: 34vw;
+}
+header .head_maintext .df {
+  display: flex;
+  flex-direction: column;
+  align-content: revert-rule;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  width: 100%;
+  height: 311px;
+}
+header .head_maintext .df .textmain_head {
+  height: 10px;
+  font-size: 30px;
+  font-weight: 200;
+  font-family: "Staatliches", sans-serif;
+}
+header .head_maintext .df .head_2_maintext {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 230px;
+}
+header .head_maintext .df .head_2_maintext hr {
+  width: 100%;
+  height: 1px;
+  background-color: grey;
+}
+header .head_maintext .df .head_2_maintext .ui {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+header .head_maintext .df .head_2_maintext .ui .text_ab {
+  font-family: "Jaro", sans-serif;
+  font-size: 26px;
+  font-weight: 200;
+  color: black;
+  text-decoration: none;
+}
+header .head_maintext .df .head_2_maintext .ui .text_find {
+  font-family: "Jaro", sans-serif;
+  font-size: 26px;
+  font-weight: 200;
+  color: black;
+  text-decoration: none;
+}
+header .head_maintext .df .head_2_maintext .ui .text_cont {
+  font-family: "Jaro", sans-serif;
+  font-size: 26px;
+  font-weight: 200;
+  color: black;
+  text-decoration: none;
+}
+
+.sect_1 {
+  width: 99vw;
+  height: 64vh;
+  background-image: url(../Home/assets/CTA\ section-1.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.sect_1 .sect_1_obsh {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: baseline;
+}
+.sect_1 .sect_1_obsh .sect_1_obsh2 {
+  background-color: #CD9D65;
+  width: 35vw;
+  height: 64vh;
+}
+.sect_1 .sect_1_obsh .sect_1_obsh2 .df {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: baseline;
+  height: 46vh;
+  gap: 4vw;
+}
+.sect_1 .sect_1_obsh .sect_1_obsh2 .df .sect_1_maintext {
+  font-size: 42px;
+  font-weight: 400;
+  font-family: "Staatliches", sans-serif;
+  display: flex;
+  justify-content: center;
+  width: 30vw;
+}
+.sect_1 .sect_1_obsh .sect_1_obsh2 .df .sect_1_but {
+  display: flex;
+  justify-content: center;
+  width: 10vw;
+}
+.sect_1 .sect_1_obsh .sect_1_obsh2 .df .sect_1_but .button_sect_1 {
+  color: #CD9D65;
+  border: none;
+  font-family: "Staatliches", sans-serif;
+  background-color: black;
+  border-radius: 55px;
+  font-size: 22px;
+  width: 76px;
+  height: 26px;
+  cursor: pointer;
+}
+
+.sect_2 {
+  width: 99vw;
+  height: 48vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.sect_2 .sect_2_slov {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 70vw;
+  gap: 2vw;
+}
+.sect_2 .sect_2_slov .sect_2_text {
+  font-size: 60px;
+  font-weight: 100;
+  font-family: "Staatliches", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.sect_2 .sect_2_slov .bit_div {
+  width: 70vw;
+}
+.sect_2 .sect_2_slov .bit_div .sect_2_but_main {
+  color: black;
+  font-family: "Staatliches", sans-serif;
+  background-color: white;
+  border-radius: 28px;
+  font-size: 22px;
+  width: 100px;
+  height: 28px;
+  cursor: pointer;
+}
+
+.sect_3 {
+  width: 99vw;
+  height: 100vh;
+  background-image: url(../Home/assets/Featured\ product-1.png);
+  background-repeat: no-repeat;
+  background-size: contain; /* вместо cover */
+  background-position: center;
+  background-color: #000;
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+  image-rendering: auto;
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  justify-content: flex-start;
+}
+.sect_3 .sect_3_obsh {
+  display: flex;
+  flex-direction: column;
+  height: 19vw;
+}
+.sect_3 .sect_3_obsh .sect_3_knop .sect_3_knoptext {
+  font-size: 28px;
+  color: white;
+  font-weight: 100;
+  font-family: "Staatliches", sans-serif;
+  border: double;
+  background-color: black;
+  width: 5vw;
+  border-radius: 24px;
+  height: 5vh;
+}
+.sect_3 .sect_3_obsh .gh {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.sect_3 .sect_3_obsh .gh .sect_3_maintext {
+  font-size: 150px;
+  font-weight: 100;
+  font-family: "Staatliches", sans-serif;
+  color: white;
+}
+.sect_3 .sect_3_obsh .gh .sect_3_minitext {
+  font-size: 30px;
+  font-weight: 100;
+  color: white;
+  font-family: "Staatliches", sans-serif;
+}
+
+:root {
+  --bg-color: #ffffff;
+  --text-color: #000000;
+}
+
+.sect_4 {
+  background-color: var(--bg-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  width: 99vw;
+  height: 155vh;
+}
+
+.menu-grid {
+  display: flex;
+  flex-wrap: wrap;
+  width: 63vw;
+  max-width: 1200px;
+  align-items: baseline;
+  gap: 40px;
+}
+
+.item-card {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 496px;
+}
+
+.item-card__view {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1/1.1;
+  overflow: hidden;
+}
+
+.item-card__img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  display: block;
+}
+
+.item-card__name {
+  position: absolute;
+  top: 25px;
+  left: 25px;
+  color: #fff;
+  font-size: 24px;
+  text-transform: uppercase;
+  font-weight: 200;
+  font-family: "Staatliches", sans-serif;
+  letter-spacing: 1px;
+}
+
+.item-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.item-card__desc {
+  font-size: 17px;
+  line-height: 1.4;
+  text-transform: uppercase;
+  color: var(--text-color);
+  font-family: "Jaro", sans-serif;
+}
+
+.item-card__link {
+  width: -moz-max-content;
+  width: max-content;
+  color: black;
+  text-decoration: none;
+  font-size: 17px;
+  text-transform: uppercase;
+  border-bottom: 1px solid #ccc;
+  font-family: "Jaro", sans-serif;
+}
+
+.sect_5 {
+  width: 99vw;
+  height: 83vh;
+}
+.sect_5 .sect_5_obsh {
+  background-color: #CD9D65;
+  width: 99vw;
+  height: 83vh;
+}
+.sect_5 .sect_5_obsh .sect_5_dva {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 38vw;
+}
+.sect_5 .sect_5_obsh .sect_5_dva .sect_5_text {
+  color: #613B0F;
+  font-size: 150px;
+  font-weight: 100;
+  font-family: "Staatliches", sans-serif;
+}
+.sect_5 .sect_5_obsh .sect_5_dva .sect_5_main {
+  color: #000000;
+  font-size: 150px;
+  font-weight: 100;
+  font-family: "Staatliches", sans-serif;
+  width: 30vw;
+}
+
+.sect_6 {
+  width: 99vw;
+  height: 78vh;
+  background-image: url(../Home/assets/Image57.png);
+  background-repeat: no-repeat;
+  background-position: right;
+  background-size: 48vw 100vh;
+}
+.sect_6 .sect_6_obsh .sect_6main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 47vw;
+  height: 43vh;
+}
+.sect_6 .sect_6_obsh .sect_6main .sect_6_main {
+  font-size: 56px;
+  font-weight: 100;
+  color: #000000;
+  font-family: "Staatliches", sans-serif;
+}
+
+.foot {
+  width: 99vw;
+  height: 55vh;
+  background-color: #CD9D65;
+}
+.foot .footer_one {
+  display: flex;
+  flex-direction: row;
+  gap: 31vw;
+  justify-content: center;
+  align-items: center;
+  width: 74vw;
+  height: 16vh;
+}
+.foot .footer_one .foot_11 .gp {
+  font-size: 30px;
+  font-weight: 100;
+  color: #000000;
+  font-family: "Jaro", sans-serif;
+  color: black;
+  text-decoration: none;
+}
+.foot .footer_one .foot_22 .gp {
+  font-size: 30px;
+  font-weight: 100;
+  color: #000000;
+  font-family: "Jaro", sans-serif;
+  color: black;
+  text-decoration: none;
+}
+.foot .foot_two {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 40vw;
+}
+.foot .foot_two .text_he {
+  font-size: 15rem;
+  font-weight: 200;
+  font-family: "Jaro", sans-serif;
+  color: black;
+  text-decoration: none;
+}
+.foot .foot_two .dh {
+  font-size: 15px;
+  font-weight: 100;
+  color: #000000;
+  font-family: "Jaro", sans-serif;
+  display: flex;
+  width: 31vw;
+}/*# sourceMappingURL=style.css.map */

@@ -1,0 +1,159 @@
+@import url("https://fonts.googleapis.com/css2?family=Staatliches&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Jaro:opsz@6..72&family=Staatliches&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+}
+
+header {
+  width: 99vw;
+  height: 9vh;
+}
+header nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 64vw;
+}
+header nav .head_maintext {
+  font-size: 55px;
+  font-family: "Jaro", sans-serif;
+  font-weight: 100;
+  color: black;
+  text-decoration: none;
+}
+header nav .head_links {
+  display: flex;
+  align-items: center;
+  gap: 3vw;
+}
+header nav .head_links .head_ab {
+  font-size: 26px;
+  font-weight: 100;
+  font-family: "Jaro", sans-serif;
+  color: black;
+  text-decoration: none;
+}
+header nav .head_links .head_find {
+  font-size: 26px;
+  font-weight: 100;
+  font-family: "Jaro", sans-serif;
+  color: black;
+  text-decoration: none;
+}
+header nav .head_links .head_cont {
+  font-size: 26px;
+  font-weight: 100;
+  font-family: "Jaro", sans-serif;
+  color: black;
+  text-decoration: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+.foot {
+  width: 99vw;
+  height: 55vh;
+  background-color: white;
+}
+.foot .footer_one {
+  display: flex;
+  flex-direction: row;
+  gap: 31vw;
+  justify-content: center;
+  align-items: center;
+  width: 74vw;
+  height: 16vh;
+}
+.foot .footer_one .foot_11 .gp {
+  font-size: 30px;
+  font-weight: 100;
+  color: #000000;
+  font-family: "Jaro", sans-serif;
+  color: black;
+  text-decoration: none;
+}
+.foot .footer_one .foot_22 .gp {
+  font-size: 30px;
+  font-weight: 100;
+  color: #000000;
+  font-family: "Jaro", sans-serif;
+  color: black;
+  text-decoration: none;
+}
+.foot .foot_two {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 40vw;
+}
+.foot .foot_two .text_he {
+  font-size: 15rem;
+  font-weight: 200;
+  font-family: "Jaro", sans-serif;
+  color: black;
+  text-decoration: none;
+}
+.foot .foot_two .dh {
+  font-size: 15px;
+  font-weight: 100;
+  color: #000000;
+  font-family: "Jaro", sans-serif;
+  display: flex;
+  width: 31vw;
+}
+
+.sect_1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url(../FindUs/Main.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 99vw;
+  height: 100vh;
+}
+.sect_1 .stock-container {
+  background-color: white;
+  width: 60vw;
+  min-height: 50vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  box-sizing: border-box;
+  justify-content: center;
+}
+.sect_1 .stock-container .stock-title {
+  font-family: "Jaro", sans-serif;
+  letter-spacing: 2px;
+  font-size: 24px;
+}
+.sect_1 .stock-container .stock-row {
+  display: flex;
+  justify-content: space-between;
+  width: 80%;
+  border-top: 1px solid black;
+  min-height: 100px;
+  align-items: flex-start;
+  padding-top: 20px;
+}
+.sect_1 .stock-container .stock-row .region {
+  font-family: "Jaro", sans-serif;
+  font-size: 20px;
+  flex: 1;
+}
+.sect_1 .stock-container .stock-row .details {
+  font-family: "Jaro", sans-serif;
+  text-align: left;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.sect_1 .stock-container .stock-row .details .details p {
+  margin: 0;
+}/*# sourceMappingURL=style.css.map */
